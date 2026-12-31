@@ -1,0 +1,118 @@
+
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@shopelectronics.com",
+      "password": "admin123",
+      "role": "ADMIN"
+    },
+    {
+      "id": 2,
+      "name": "Customer",
+      "email": "customer@gmail.com",
+      "password": "user123",
+      "role": "CUSTOMER"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Dell Inspiron 15 Laptop",
+      "category": "Laptops",
+      "brand": "Dell",
+      "price": 55999,
+      "originalPrice": 64999,
+      "stock": 10,
+      "rating": 4.5,
+      "description": "Dell Inspiron laptop with powerful performance, 16GB RAM and SSD storage.",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+    },
+    {
+      "id": 2,
+      "name": "Samsung Galaxy Smartphone",
+      "category": "Mobiles",
+      "brand": "Samsung",
+      "price": 24999,
+      "originalPrice": 29999,
+      "stock": 15,
+      "rating": 4.4,
+      "description": "Samsung smartphone with excellent display, camera and battery performance.",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+    },
+    {
+      "id": 3,
+      "name": "Sony Wireless Headphones",
+      "category": "Headphones",
+      "brand": "Sony",
+      "price": 3999,
+      "originalPrice": 4999,
+      "stock": 20,
+      "rating": 4.3,
+      "description": "Wireless headphones with comfortable ear cushions and quality sound.",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+    },
+    {
+      "id": 4,
+      "name": "LG Smart Television",
+      "category": "Televisions",
+      "brand": "LG",
+      "price": 42999,
+      "originalPrice": 49999,
+      "stock": 8,
+      "rating": 4.6,
+      "description": "LG smart television with stunning display and smart entertainment features.",
+      "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=600"
+    },
+    {
+      "id": 5,
+      "name": "Apple iPhone",
+      "category": "Mobiles",
+      "brand": "Apple",
+      "price": 69999,
+      "originalPrice": 74999,
+      "stock": 12,
+      "rating": 4.8,
+      "description": "Apple iPhone with advanced camera capabilities and smooth performance.",
+      "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=600"
+    },
+    {
+      "id": 6,
+      "name": "HP Pavilion Laptop",
+      "category": "Laptops",
+      "brand": "HP",
+      "price": 62999,
+      "originalPrice": 69999,
+      "stock": 7,
+      "rating": 4.5,
+      "description": "HP Pavilion laptop for productivity, study and entertainment.",
+      "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600"
+    },
+    {
+      "id": 7,
+      "name": "Logitech Wireless Mouse",
+      "category": "Accessories",
+      "brand": "Logitech",
+      "price": 899,
+      "originalPrice": 1299,
+      "stock": 30,
+      "rating": 4.2,
+      "description": "Ergonomic wireless mouse for everyday computer usage.",
+      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600"
+    },
+    {
+      "id": 8,
+      "name": "JBL Bluetooth Speaker",
+      "category": "Accessories",
+      "brand": "JBL",
+      "price": 2499,
+      "originalPrice": 3499,
+      "stock": 18,
+      "rating": 4.4,
+      "description": "Portable Bluetooth speaker with powerful sound.",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600"
+    }
+  ],
+  "orders": []
+}
